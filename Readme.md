@@ -13,7 +13,6 @@ Event tracking and analytics API built with Node.js, Express, and MySQL.
 - Testing
 - Project Structure
 - Troubleshooting
-- License
 
 ## Overview
 This service captures user events (page views, button clicks) and exposes a simple analytics report per user. On startup it validates DB connectivity and applies required migrations automatically.
@@ -90,6 +89,3 @@ jest.config.js          # Jest configuration
 ## Troubleshooting
 - Ensure MySQL is running and credentials in `.env` are correct.
 - If the server exits on startup, check logs for DB health/migration errors.
-
-## License
-ISC
